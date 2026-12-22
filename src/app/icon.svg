@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Rudrax">
+  <rect width="64" height="64" fill="#C4161C"/>
+  <polygon points="0,42 32,20 64,42 64,64 0,64" fill="#F2ECE0"/>
+  <rect x="2" y="2" width="60" height="60" fill="none" stroke="#111111" stroke-width="3"/>
+  <text x="32" y="54" text-anchor="middle" font-family="Impact, 'Arial Narrow', sans-serif" font-size="30" font-weight="700" fill="#111111">R</text>
+</svg>
