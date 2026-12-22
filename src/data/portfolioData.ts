@@ -53,7 +53,7 @@ export const portfolioData = {
     statusBadge: "Open to AI research, full-stack web development, and UI/UX design roles",
     location: "Punjab / Manipur, India",
     email: "krudrax16@gmail.com",
-    resumeUrl: "https://drive.google.com/file/d/1ec5AAaENdN1BaUuiScZk7T6HSJEO4rMf/view?usp=sharing",
+    resumeUrl: "https://drive.google.com/file/d/1WIarxVnhoF-eYOuOaeCouP-KUs3M0EmU/view?usp=sharing",
     socials: {
       github: "https://github.com/NansKong",
       linkedin: "https://www.linkedin.com/in/rudrax-kongbrailatpam/",
